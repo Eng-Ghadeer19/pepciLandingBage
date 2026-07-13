@@ -1,0 +1,164 @@
+/* body{
+    background-image: radial-gradient( circle , black 30% , gold);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+div{
+    display: flex;
+    align-items: center;
+    
+
+}
+form{
+    display: flex;
+    align-self: center;
+    justify-content: space-evenly;
+    background-color: black;
+    box-shadow:0 0 20px gold;
+    border-radius: 80px;
+    width: 400px;
+    height: 400px;
+    flex-direction: column;
+    gap: 20px;
+}
+input{
+display: flex;
+align-self: center;
+border-radius: 40px;
+text-align: center;
+color: gold;
+outline: none;
+background-color: transparent;
+width: fit-content;
+padding: 20px;
+font-size: 30px;
+height: 100px;;
+}
+.submit{
+    background-image: linear-gradient( purple , gold);
+    align-self: center;
+    width: 150px;
+}
+h2{
+    color: gold;
+    align-self: center;
+} */
+ @import url('https://fonts.googleapis.com/css2?family=Roboto:ital,wght@1,100&display=swap');
+ 
+ *{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+ }
+ .home{
+    
+    background-color: blue;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    height: 100vh;
+    overflow: hidden;
+ }
+ nav{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px;
+ }
+ a{
+    color: white;
+    text-decoration: none;
+    padding: 20px;
+    font-weight: 20px;
+ }
+ ul{
+    list-style: none;
+    display: flex;
+    align-items: center;
+ }
+ nav .logo{
+    width: 50px;
+ }
+ .home .content{
+   height: 70%;
+   display: flex;
+   justify-content: space-between;
+   align-items: center;
+   
+   
+ }
+ .home{
+   padding: 0 90px;
+   color: white;
+
+ }
+ .home .content img{
+   width: 220px;
+   animation: animation2 1s ease-out;
+ }
+ .home .content .content-text h1{
+   font-size: 40px;
+   font-weight: 900px;
+   margin-bottom: 10px;
+   
+ }
+ span{
+   font-size: 70px;
+ }
+ h1{
+   text-transform:uppercase;
+   font-weight: 900px;
+ }
+   p{
+   font-weight: 900px;
+   margin-bottom: 30px;
+   line-height: 1.4;
+   width: 60%;
+  }
+  .btn{
+   font-size: 14px;
+   padding: 10px 15px;
+   border-radius: 30px;
+   color: black;
+   background-color: white;
+  }
+  .btn:hover{
+   background-color: transparent;
+   color: white;
+   border: 1px solid white;
+  }
+  .social{
+   margin-left: 3rem;
+
+  display: flex;
+  flex-direction: column;
+  }
+    .social i{
+      color: white;
+      font-size: 25px;
+      margin: 10px 0;
+    }
+    .pepci-type{
+      width: 100px;
+      margin: auto;
+      display: block;
+      animation: animation1 1s ease-out;
+      display: flex;
+      flex-direction: column;
+    }
+
+    @keyframes animation1 {
+      0%{
+        transform: translatey(200px);
+      }
+      100%{
+        transform: translate(0);
+      }
+    }
+        @keyframes animation2 {
+      0%{
+        transform: translatex(500px);
+      }
+      100%{
+        transform: translate(0);
+      }
+    }
